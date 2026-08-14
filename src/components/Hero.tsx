@@ -31,7 +31,9 @@ export function Hero() {
 
           <div className="mt-8 flex flex-col gap-4 sm:flex-row">
             <a
-              href="#telecharger"
+              href="https://expo.dev/accounts/djedje-ngapi/projects/pharmalink/builds/932e640f-6853-4410-acc4-74643c83177f"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-full bg-emerald-600 px-7 py-3.5 text-base font-semibold text-white shadow-lg shadow-emerald-600/25 transition-all hover:bg-emerald-700 hover:shadow-xl hover:shadow-emerald-600/30"
             >
               Télécharger gratuitement

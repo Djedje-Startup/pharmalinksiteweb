@@ -49,7 +49,9 @@ export function Navbar() {
 
         <div className="hidden md:block">
           <a
-            href="#telecharger"
+            href="https://expo.dev/accounts/djedje-ngapi/projects/pharmalink/builds/932e640f-6853-4410-acc4-74643c83177f"
+            target="_blank"
+            rel="noopener noreferrer"
             className="rounded-full bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-emerald-600/25 transition-all hover:bg-emerald-700 hover:shadow-lg hover:shadow-emerald-600/30"
           >
             Télécharger l'app
@@ -82,7 +84,9 @@ export function Navbar() {
               </a>
             ))}
             <a
-              href="#telecharger"
+              href="https://expo.dev/accounts/djedje-ngapi/projects/pharmalink/builds/932e640f-6853-4410-acc4-74643c83177f"
+              target="_blank"
+              rel="noopener noreferrer"
               onClick={() => setOpen(false)}
               className="mt-2 rounded-full bg-emerald-600 px-5 py-2.5 text-center text-sm font-semibold text-white"
             >

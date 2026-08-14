@@ -21,7 +21,9 @@ export function CtaDownload() {
 
         <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <a
-            href="#"
+            href="https://expo.dev/accounts/djedje-ngapi/projects/pharmalink/builds/932e640f-6853-4410-acc4-74643c83177f"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex w-64 items-center justify-center gap-3 rounded-xl bg-slate-900 px-6 py-3.5 text-white transition-colors hover:bg-slate-800"
           >
             <svg viewBox="0 0 24 24" className="size-6" fill="currentColor">
@@ -34,7 +36,9 @@ export function CtaDownload() {
           </a>
 
           <a
-            href="#"
+            href="https://expo.dev/accounts/djedje-ngapi/projects/pharmalink/builds/932e640f-6853-4410-acc4-74643c83177f"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex w-64 items-center justify-center gap-3 rounded-xl bg-slate-900 px-6 py-3.5 text-white transition-colors hover:bg-slate-800"
           >
             <svg viewBox="0 0 24 24" className="size-6" fill="currentColor">
