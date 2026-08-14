@@ -21,9 +21,8 @@ export function CtaDownload() {
 
         <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <a
-            href="https://expo.dev/accounts/djedje-ngapi/projects/pharmalink/builds/932e640f-6853-4410-acc4-74643c83177f"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="https://github.com/Djedje-Startup/pharmalinksiteweb/releases/download/v1.0.0/application-932e640f-6853-4410-acc4-74643c83177f.apk"
+            download="PharmaLink.apk"
             className="inline-flex w-64 items-center justify-center gap-3 rounded-xl bg-slate-900 px-6 py-3.5 text-white transition-colors hover:bg-slate-800"
           >
             <svg viewBox="0 0 24 24" className="size-6" fill="currentColor">
@@ -36,9 +35,8 @@ export function CtaDownload() {
           </a>
 
           <a
-            href="https://expo.dev/accounts/djedje-ngapi/projects/pharmalink/builds/932e640f-6853-4410-acc4-74643c83177f"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="https://github.com/Djedje-Startup/pharmalinksiteweb/releases/download/v1.0.0/application-932e640f-6853-4410-acc4-74643c83177f.apk"
+            download="PharmaLink.apk"
             className="inline-flex w-64 items-center justify-center gap-3 rounded-xl bg-slate-900 px-6 py-3.5 text-white transition-colors hover:bg-slate-800"
           >
             <svg viewBox="0 0 24 24" className="size-6" fill="currentColor">
